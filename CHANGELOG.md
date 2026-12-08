@@ -1,3 +1,10 @@
+## [2.6.2](https://github.com/varletjs/rattail/compare/v2.6.1...v2.6.2) (2026-12-08)
+
+### Bug Fixes
+
+* **cli:** pass a config env when vite.config exports a function ([#59](https://github.com/varletjs/rattail/issues/59)) ([f05a8cf](https://github.com/varletjs/rattail/commit/f05a8cf2bebb0420eee7ddba78f20be8de584b60))
+* **groupBy:** support keys that exist on Object.prototype ([#58](https://github.com/varletjs/rattail/issues/58)) ([06b3ab6](https://github.com/varletjs/rattail/commit/06b3ab6bbded5a7d69e6d33bcff8e4581b3178ed))
+
 ## [2.6.1](https://github.com/varletjs/rattail/compare/v2.6.0...v2.6.1) (2026-11-16)
 
 ### Bug Fixes
