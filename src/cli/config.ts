@@ -37,13 +37,15 @@ export type RattailConfig = {
   changelog?: ChangelogOptions
 }
 
+const VITE_CONFIG_ENV = { command: 'serve', mode: 'development', isSsrBuild: false, isPreview: false }
+
 export async function getConfig() {
   const { config } = await loadConfig<RattailConfig>({
     sources: [
       {
         files: 'vite.config',
         async rewrite(config) {
-          const resolved = (await callOrReturn(config)) as any
+          const resolved = (await callOrReturn(config, VITE_CONFIG_ENV)) as any
 
           return resolved?.rattail
         },
