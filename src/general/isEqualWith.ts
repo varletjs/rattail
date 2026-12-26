@@ -128,8 +128,10 @@ export function isEqualWith(value: any, other: any, fn: (value: any, other: any)
         return false
       }
 
-      const result = valueOwnKeys.every((k) =>
-        baseIsEqual(value[k as keyof typeof value], other[k as keyof typeof other], valueStack, otherStack),
+      const result = valueOwnKeys.every(
+        (k) =>
+          Object.prototype.hasOwnProperty.call(other, k) &&
+          baseIsEqual(value[k as keyof typeof value], other[k as keyof typeof other], valueStack, otherStack),
       )
 
       valueStack.delete(value)
