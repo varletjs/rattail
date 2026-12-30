@@ -1,7 +1,8 @@
 // @vitest-environment node
 
+import type { UserConfig } from 'vite-plus'
 import { expect, it } from 'vite-plus/test'
-import { fmt, lint, staged } from '../src/vite-plus'
+import { defineConfig, fmt, lint, staged } from '../src/vite-plus'
 
 it('creates the default lint config', () => {
   const config = lint()
@@ -52,4 +53,10 @@ it('creates the format and staged configs', () => {
     '*.{md,json,yaml,yml,html,css,scss,less}': 'vp fmt --no-error-on-unmatched-pattern',
     '*.vue': ['vp fmt --no-error-on-unmatched-pattern', 'vp lint --fix --no-error-on-unmatched-pattern'],
   })
+})
+
+it('composes presets with the bundled Vite+ configuration types', () => {
+  const config = { lint: lint(), fmt: fmt(), staged: staged() } satisfies UserConfig
+
+  expect(defineConfig(config)).toMatchObject(config)
 })

@@ -1,6 +1,6 @@
-import type { OxfmtConfig } from 'oxfmt'
-import type { DummyRule, OxlintConfig, OxlintOverride } from 'oxlint'
 import { defineConfig as defineVitePlusConfig, type ConfigEnv, type UserConfig } from 'vite-plus'
+import type { OxfmtConfig } from 'vite-plus/fmt'
+import type { DummyRule, OxlintConfig, OxlintOverride } from 'vite-plus/lint'
 import type { HookConfig, RattailConfig } from '../cli/config'
 
 export type { DummyRule, OxlintConfig, OxlintOverride }
