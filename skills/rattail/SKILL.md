@@ -232,17 +232,18 @@ import { isString, debounce, cloneDeep /* ... */ } from 'rattail'
 
 ### Function
 
-| Function                                         | Description                                                                              |
-| ------------------------------------------------ | ---------------------------------------------------------------------------------------- |
-| [`NOOP`](references/NOOP.md)                     | This method returns `undefined`.                                                         |
-| [`call`](references/call.md)                     | Call a single function or multiple functions and pass arguments to them.                 |
-| [`callOrReturn`](references/callOrReturn.md)     | Calls a function with args if input is a function, otherwise returns the input directly. |
-| [`once`](references/once.md)                     | Creates a function that will only execute once.                                          |
-| [`debounce`](references/debounce.md)             | Create a `debounce` function that delays execution by `delay` ms after the last call.    |
-| [`throttle`](references/throttle.md)             | Create a throttle function that calls `fn` at most once every `delay` ms.                |
-| [`tryCall`](references/tryCall.md)               | Safely call a function and return an `[error, result]` tuple.                            |
-| [`tryAsyncCall`](references/tryAsyncCall.md)     | Safely call an async function and return a `Promise<[error, result]>` tuple.             |
-| [`raceWithSignal`](references/raceWithSignal.md) | Wait for an asynchronous task to finish, or stop waiting when cancellation is requested. |
+| Function                                                   | Description                                                                                      |
+| ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| [`NOOP`](references/NOOP.md)                               | This method returns `undefined`.                                                                 |
+| [`call`](references/call.md)                               | Call a single function or multiple functions and pass arguments to them.                         |
+| [`callOrReturn`](references/callOrReturn.md)               | Calls a function with args if input is a function, otherwise returns the input directly.         |
+| [`once`](references/once.md)                               | Creates a function that will only execute once.                                                  |
+| [`debounce`](references/debounce.md)                       | Create a `debounce` function that delays execution by `delay` ms after the last call.            |
+| [`throttle`](references/throttle.md)                       | Create a throttle function that calls `fn` at most once every `delay` ms.                        |
+| [`tryCall`](references/tryCall.md)                         | Safely call a function and return an `[error, result]` tuple.                                    |
+| [`tryAsyncCall`](references/tryAsyncCall.md)               | Safely call an async function and return a `Promise<[error, result]>` tuple.                     |
+| [`createSafeAsyncCall`](references/createSafeAsyncCall.md) | Create an async caller that sends every error to one handler and returns `undefined` on failure. |
+| [`raceWithSignal`](references/raceWithSignal.md)           | Wait for an asynchronous task to finish, or stop waiting when cancellation is requested.         |
 
 ### File
 

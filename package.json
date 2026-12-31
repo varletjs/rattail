@@ -1,6 +1,6 @@
 {
   "name": "rattail",
-  "version": "2.6.2",
+  "version": "2.7.0",
   "description": "A Vite+ oriented, AI Agent friendly front-end toolchain",
   "keywords": [
     "ai-agent",
@@ -119,17 +119,19 @@
   },
   "devDependencies": {
     "@types/node": "^22.20.0",
-    "@vitejs/plugin-vue": "6.0.8",
-    "@vitest/coverage-istanbul": "5.0.3",
+    "@vitejs/plugin-vue": "6.1.2",
+    "@vitest/coverage-istanbul": "catalog:",
     "esbuild": "^0.28.1",
     "jsdom": "^25.0.1",
     "oxc-minify": "^0.124.0",
-    "oxfmt": "0.64.0",
-    "oxlint": "1.79.0",
+    "oxfmt": "0.85.0",
+    "oxlint": "1.100.0",
     "tsx": "^4.21.0",
     "typescript": "5.9.3",
-    "vite-plus": "1.1.0",
-    "vitepress": "2.0.0-alpha.17"
+    "vite": "catalog:",
+    "vite-plus": "catalog:",
+    "vitepress": "2.0.0-alpha.17",
+    "vitest": "catalog:"
   },
   "peerDependencies": {
     "oxfmt": ">=0.64.0",
@@ -150,15 +152,5 @@
   "engines": {
     "pnpm": ">=10.0.0"
   },
-  "packageManager": "pnpm@10.33.0",
-  "pnpm": {
-    "peerDependencyRules": {
-      "allowAny": [
-        "vite"
-      ],
-      "allowedVersions": {
-        "vite": "*"
-      }
-    }
-  }
+  "packageManager": "pnpm@10.33.0"
 }
