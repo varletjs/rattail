@@ -1,3 +1,14 @@
+# [2.7.0](https://github.com/varletjs/rattail/compare/v2.6.2...v2.7.0) (2026-12-31)
+
+### Bug Fixes
+
+* **isEqual:** treat objects with different keys as unequal ([#60](https://github.com/varletjs/rattail/issues/60)) ([5c831b0](https://github.com/varletjs/rattail/commit/5c831b04f534e87d782cd9200f0cb8e201894807))
+* **vite-plus:** align presets with the latest toolchain ([#61](https://github.com/varletjs/rattail/issues/61)) ([ad2fb51](https://github.com/varletjs/rattail/commit/ad2fb51cf44961022b7c4b7a770e281c1d7e06d5))
+
+### Features
+
+* add createSafeAsyncCall function ([#62](https://github.com/varletjs/rattail/issues/62)) ([0986e09](https://github.com/varletjs/rattail/commit/0986e0933a4f498905ec6d6b050b46c31e776d6a))
+
 ## [2.6.2](https://github.com/varletjs/rattail/compare/v2.6.1...v2.6.2) (2026-12-08)
 
 ### Bug Fixes
